@@ -1,0 +1,223 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>[Shahbaz communication computer academy] - Computer Courses & Training</title>
+  <meta name="description" content="[City]'s best computer academy offering MS Office, Web Development, Graphic Design, Programming, and Networking courses. Certified instructors. Enroll now!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--brand:#0b72ff;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:#f8fafc;color:#0f172a;line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    header{background:linear-gradient(90deg,var(--brand),#2ea3ff);color:white;padding:28px 0}
+    .nav{display:flex;justify-content:space-between;align-items:center}
+    .logo{font-weight:700;font-size:20px}
+    nav a{color:white;text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:flex;flex-direction:column;gap:16px;padding:36px 0}
+    .hero h1{font-size:28px;margin:0}
+    .hero p{color:rgba(255,255,255,0.95);margin:0}
+    .btn{display:inline-block;background:white;color:var(--brand);padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+    .secondary{background:rgba(255,255,255,0.15);color:#fff;border:1px solid rgba(255,255,255,0.18)}/* sections */
+section{padding:32px 0}
+h2{font-size:20px;margin:0 0 14px}
+.grid{display:grid;gap:18px}
+.courses{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 6px 18px rgba(12,14,20,0.06)}
+.muted{color:var(--muted)}
+.course-meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.contact-grid{grid-template-columns:1fr 360px}
+.faq p{margin:8px 0}
+
+footer{background:#0b1220;color:#cbd5e1;padding:20px;margin-top:24px;border-top:1px solid rgba(255,255,255,0.02)}
+
+/* responsive */
+@media (max-width:900px){.courses{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.nav{flex-direction:column;gap:12px}.hero h1{font-size:22px}}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">[Shahbaz communication]</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container hero" id="home">
+      <h1>Learn Digital Skills — Build Your Career</h1>
+      <p>Practical, short-term, and certified computer courses. Start learning today — limited seats available!</p>
+      <div style="display:flex;gap:12px;margin-top:8px">
+        <a class="btn" href="#admission">Enroll Now</a>
+        <a class="btn secondary" href="#courses">View Courses</a>
+      </div>
+    </div>
+  </header>  <main class="container">
+    <!-- Why choose us -->
+    <section>
+      <h2>Why Choose Us</h2>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px">
+        <div class="card"><strong>Experienced Instructors</strong><p class="muted">Learn from industry professionals with real project experience.</p></div>
+        <div class="card"><strong>Hands-on Projects</strong><p class="muted">Every course includes a portfolio project to show employers.</p></div>
+        <div class="card"><strong>Placement Support</strong><p class="muted">CV help and interview preparation for graduates.</p></div>
+      </div>
+    </section><!-- Courses -->
+<section id="courses">
+  <h2>Our Courses</h2>
+  <div class="grid courses" style="margin-top:12px">
+
+    <div class="card">
+      <h3>Computer Basics</h3>
+      <p class="muted">Duration: 3 Weeks • Certificate: Yes</p>
+      <p>Topics: Windows, Typing, Internet, Email, File Management.</p>
+      <div class="course-meta"><strong>Rs. 2,000</strong><a class="btn" href="#admission">Enroll</a></div>
+    </div>
+
+    <div class="card">
+      <h3>MS Office Complete</h3>
+      <p class="muted">Duration: 4 Weeks • Certificate: Yes</p>
+      <p>Word, Excel, PowerPoint — resume & reporting projects included.</p>
+      <div class="course-meta"><strong>Rs. 3,000</strong><a class="btn" href="#admission">Enroll</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Web Development</h3>
+      <p class="muted">Duration: 8 Weeks • Project: Portfolio Website</p>
+      <p>HTML, CSS, JavaScript, Responsive Design, Basic PHP/MySQL.</p>
+      <div class="course-meta"><strong>Rs. 5,000</strong><a class="btn" href="#admission">Enroll</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Graphic Design</h3>
+      <p class="muted">Duration: 6 Weeks • Tools: Photoshop, Illustrator</p>
+      <p>Logos, posters, social media graphics — portfolio ready.</p>
+      <div class="course-meta"><strong>Rs. 4,000</strong><a class="btn" href="#admission">Enroll</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Python Programming</h3>
+      <p class="muted">Duration: 8 Weeks • Projects: Small Apps</p>
+      <p>Basics: Variables, Loops, Functions, File Handling, Mini Projects.</p>
+      <div class="course-meta"><strong>Rs. 6,000</strong><a class="btn" href="#admission">Enroll</a></div>
+    </div>
+
+    <div class="card">
+      <h3>Networking / CCNA Foundations</h3>
+      <p class="muted">Duration: 10 Weeks • Practical Labs</p>
+      <p>Routers, switches, IP addressing, subnetting, lab practice.</p>
+      <div class="course-meta"><strong>Rs. 10,000</strong><a class="btn" href="#admission">Enroll</a></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Admission -->
+<section id="admission">
+  <h2>Admission</h2>
+  <p class="muted">Simple 4-step process to join a batch.</p>
+  <ol>
+    <li>Fill the online form or visit the Shahbaz communication academy.</li>
+    <li>Bring CNIC / ID and course fee (or deposit slip).</li>
+    <li>Optional entry test or interview.</li>
+    <li>Confirm schedule and start classes.</li>
+  </ol>
+
+  <div class="grid contact-grid" style="margin-top:16px">
+    <div class="card">
+      <h3>Online Admission Form</h3>
+      <form id="admissionForm" action="#" method="post">
+        <label>Full Name<br><input required name="fullname" placeholder="Your full name" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <label style="flex:1">Father's Name<br><input name="father" placeholder="Father's name" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+          <label style="flex:1">CNIC / B-Form<br><input name="cnic" placeholder="XXXXX-XXXXXXX-X" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <label style="flex:1">Mobile Number<br><input name="phone" placeholder="+92xxxxxxxxxx" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+          <label style="flex:1">Email<br><input name="email" placeholder="" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+        </div>
+        <label style="display:block;margin-top:8px">Course Interested In<br>
+          <select name="course" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8">
+            <option>Computer Basics</option>
+            <option>MS Office</option>
+            <option>Web Development</option>
+            <option>Graphic Design</option>
+            <option>Python Programming</option>
+            <option>Networking / CCNA</option>
+          </select>
+        </label>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <label style="flex:1">Preferred Batch<br><input name="batch" placeholder="Morning / Evening / Weekend" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+          <label style="flex:1">Education Level<br><input name="edu" placeholder="Matric / Intermediate / Graduate" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></label>
+        </div>
+        <label style="display:block;margin-top:8px">Address<br><textarea name="near bhatti medical center" placeholder="Your address" style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #e6eef8"></textarea></label>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button type="submit" class="btn">Submit Application</button>
+          <a class="btn secondary" href="tel:03023084424">Call / WhatsApp</a>
+        </div>
+        <p class="muted" style="margin-top:8px">Payment Options: Bank transfer, Easypaisa / JazzCash. Send payment slip to mudasir534agmail</p>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Contact & Location</h3>
+      <p><strong>Phone:</strong> 03023084424<br><strong>Email:</strong> mudasir534agmail.com </p>
+      <p><strong>Address:</strong><br>[near bhatti medical center]</p>
+      <div style="margin-top:12px">
+        <h4>Opening Hours</h4>
+        <p class="muted">Mon - set: 10:00 AM - 8:00 PM<br>fri: 10:00 AM - 1:00 PM-3:00 PM - 8:00 PM</p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- FAQ & Testimonials -->
+<section>
+  <div style="display:flex;gap:20px;flex-direction:row;align-items:flex-start">
+    <div style="flex:1">
+      <h2>FAQ</h2>
+      <div class="faq card" style="margin-top:12px">
+        <p><strong>Q:</strong> When do new batches start?</p>
+        <p class="muted"><strong>A:</strong> New batches start every month. Contact us for exact dates.</p>
+        <p><strong>Q:</strong> Is there any age limit?</p>
+        <p class="muted"><strong>A:</strong> No, all ages are welcome.</p>
+        <p><strong>Q:</strong> Do you provide certificates?</p>
+        <p class="muted"><strong>A:</strong> Yes, certificates are issued after course completion.</p>
+      </div>
+    </div>
+
+    <div style="width:360px">
+      <h2>Testimonials</h2>
+      <div class="card" style="margin-top:12px">
+        <p>“Thanks to this academy, I got my first job in IT!” — <em>Ahmed</em></p>
+        <p>“Practical teaching and friendly environment.” — <em>Sara</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <div>© <span id="year"></span> [Shahbaz communication academy]. All Rights Reserved.</div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="#" style="color:inherit;text-decoration:none">Terms</a>
+        <a href="#" style="color:inherit;text-decoration:none">Privacy</a>
+      </div>
+    </div>
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Simple form handler: replace with your backend endpoint or form processor (Formspree, Netlify Forms, etc.)
+    document.getElementById('admissionForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thank you! Your application has been recorded. Please contact the academy to complete payment.');
+      this.reset();
+    });
+  </script></body>
+</html>
